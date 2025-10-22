@@ -3338,14 +3338,14 @@ openbb-core = ">=1.5.1,<2.0.0"
 
 [[package]]
 name = "openbb-fmp"
-version = "1.5.0"
+version = "1.5.1"
 description = "FMP extension for OpenBB"
 optional = false
-python-versions = "<3.14,>=3.9.21"
+python-versions = "<3.14,>=3.10"
 groups = ["main"]
 files = [
-    {file = "openbb_fmp-1.5.0-py3-none-any.whl", hash = "sha256:920b025e7ea099d390c02c7320f01ba7d94a2155f37aecdbba46004cb8d9bfb1"},
-    {file = "openbb_fmp-1.5.0.tar.gz", hash = "sha256:b160f45357236807c6eb0b5c2bc6805719c22685d7aeb6a27a78f7d4d45b099f"},
+    {file = "openbb_fmp-1.5.1-py3-none-any.whl", hash = "sha256:7dd75ff1b43a262e21c37ca6cf1f45ea5cad70afd93448ccf87b6ba3120517e9"},
+    {file = "openbb_fmp-1.5.1.tar.gz", hash = "sha256:986cba0d802c66034587eca17076577d0734244939ab355556f2b454a4f935d9"},
 ]
 
 [package.dependencies]
@@ -6178,4 +6178,4 @@ wsj = ["openbb-wsj"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10,<3.14"
-content-hash = "74aa34922fd5b5dde0b10df4e402878ea12dcb56bb549ea105768d47afff8309"
+content-hash = "529991b382a9f6cbc905caa733a45e0f36cac5943a19619dd4e1121bf18b1dd1"
